@@ -10,11 +10,27 @@
     <link type="text/css" rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <svg class="spinner" width="40" height="40" viewBox="0 0 50 50" role="img" aria-label="Loading">
+    <div id="game"></div>
+    <svg id="loading" class="spinner" width="40" height="40" viewBox="0 0 50 50" role="img" aria-label="Loading">
         <circle cx="25" cy="25" r="20" stroke="#888" stroke-opacity="0.3" stroke-width="4" fill="none"/>
         <circle cx="25" cy="25" r="20" stroke="#888" stroke-width="4" fill="none" stroke-linecap="round"
                 stroke-dasharray="90 125"/>
     </svg>
+    <dialog id="end" aria-labelledby="end-title">
+        <img src="apple-touch-icon.png" alt="">
+        <h1 id="end-title">There is more in the app</h1>
+        <p>This is a taste of Sudoku. The app has a new puzzle every day, jigsaw boards, trials and duels with friends.</p>
+        <a class="store" href="https://play.google.com/store/apps/details?id=io.hmousavi.sudoku&amp;referrer=utm_source%3Delec60.github.io%26utm_medium%3Dweb_demo%26utm_campaign%3Dsudoku_play">Get it on Google Play</a>
+        <p class="soon">Coming soon to iPhone</p>
+        <button id="back" type="button">Back to the game</button>
+        <a class="more" href="https://elec60.github.io/">More games by Elec60Studio</a>
+    </dialog>
+    <script>
+        // The game calls this after a win.
+        const end = document.getElementById("end");
+        function showEndCard() { if (!end.open) end.showModal(); }
+        document.getElementById("back").onclick = () => end.close();
+    </script>
     <script src="webApp.js"></script>
 </body>
 </html>

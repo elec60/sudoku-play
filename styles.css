@@ -18,3 +18,54 @@ html, body {
 @keyframes spin {
     to { transform: rotate(360deg); }
 }
+
+#game {
+    width: 100%;
+    height: 100%;
+}
+
+#end {
+    box-sizing: border-box;
+    width: min(400px, calc(100vw - 32px));
+    max-height: calc(100dvh - 32px);
+    overflow: auto;
+    padding: 28px 24px;
+    border: 1px solid rgb(255 255 255 / .16);
+    border-radius: 28px;
+    background: #171a36;
+    color: #fff;
+    font: 15px/1.5 system-ui, sans-serif;
+    text-align: center;
+}
+
+#end::backdrop { background: rgb(0 0 0 / .65); }
+#end img { width: 76px; height: 76px; border-radius: 18px; }
+#end h1 { margin: 12px 0 6px; font-size: 26px; line-height: 1.2; }
+#end p { margin: 0 0 18px; opacity: .85; }
+
+#end .store {
+    display: block;
+    padding: 13px 18px;
+    border-radius: 16px;
+    background: #ffc94d;
+    color: #2a1a05;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#end .soon { margin: 10px 0; font-weight: 600; }
+
+#end button {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 12px;
+    border: 1px solid rgb(255 255 255 / .2);
+    border-radius: 14px;
+    background: rgb(255 255 255 / .08);
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#end .more { color: inherit; font-size: 13px; opacity: .85; }
